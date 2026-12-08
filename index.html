@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ShopTrust helps shoppers identify warning signs of suspicious online shopping websites.">
+
+    <title>ShopTrust | Shop Safely Online</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">🛡️</span>
+            ShopTrust
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#scanner">URL Scanner</a>
+            <a href="#features">Features</a>
+            <a href="#checklist">Safety Checklist</a>
+            <a href="#history">History</a>
+        </nav>
+
+        <a href="#scanner" class="nav-button">Scan Website</a>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    YOUR ONLINE SHOPPING SAFETY PARTNER
+                </span>
+
+                <h1>
+                    Shop Smart.<br>
+                    Stay <span>Safe.</span> Stay Secure.
+                </h1>
+
+                <p>
+                    Protect yourself from suspicious online stores.
+                    Analyse website URLs, identify warning signs
+                    and make smarter shopping decisions with ShopTrust.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#scanner" class="primary-button">
+                        Scan a Website →
+                    </a>
+
+                    <a href="#features" class="secondary-button">
+                        Explore Features
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    ✓ Free to use
+                    <span>✓ Rule-based analysis</span>
+                    <span>✓ Explainable results</span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="shield-circle">
+                    <span>🛡️</span>
+                </div>
+
+                <div class="floating-card">
+                    <span class="status-dot"></span>
+                    ShopTrust Protection
+                    <strong>Warning signs matter.</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- URL SCANNER -->
+        <section class="section scanner-section" id="scanner">
+
+            <div class="section-heading">
+                <span class="eyebrow">WEBSITE SECURITY CHECK</span>
+                <h2>Check Before You Shop</h2>
+                <p>
+                    Enter a shopping website URL to examine
+                    possible suspicious indicators.
+                </p>
+            </div>
+
+            <div class="scanner-card">
+
+                <label for="websiteUrl">Shopping Website URL</label>
+
+                <div class="scanner-input">
+                    <input
+                        type="text"
+                        id="websiteUrl"
+                        placeholder="https://example.com"
+                        autocomplete="url"
+                    >
+
+                    <button type="button" id="scanButton">
+                        🔍 Scan Website
+                    </button>
+                </div>
+
+                <p class="input-note">
+                    Enter the website address you want to analyse.
+                </p>
+
+                <div id="scanResult" class="result-area" aria-live="polite">
+                    <div class="empty-result">
+                        <span>🔎</span>
+                        <h3>Ready to analyse</h3>
+                        <p>Your scan results will appear here.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="section features-section" id="features">
+
+            <div class="section-heading">
+                <span class="eyebrow">SHOPTRUST TOOLS</span>
+                <h2>Everything You Need to Shop Smarter</h2>
+                <p>
+                    Multiple tools to help you recognise
+                    possible online shopping risks.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+
+                <!-- REVIEW ANALYSER -->
+                <article class="feature-card" id="reviews">
+                    <div class="feature-icon">📝</div>
+
+                    <h3>Review Analyser</h3>
+
+                    <p>
+                        Examine product reviews for repetitive
+                        wording, promotional language and
+                        suspicious patterns.
+                    </p>
+
+                    <textarea
+                        id="reviewInput"
+                        placeholder="Paste product reviews here. Separate each review with a new line."
+                        rows="5"
+                    ></textarea>
+
+                    <button type="button" id="reviewButton" class="tool-button">
+                        Analyse Reviews
+                    </button>
+
+                    <div id="reviewResult" class="tool-result"
+                         aria-live="polite"></div>
+                </article>
+
+
+                <!-- DISCOUNT CALCULATOR -->
+                <article class="feature-card" id="discount">
+
+                    <div class="feature-icon">💰</div>
+
+                    <h3>Discount Calculator</h3>
+
+                    <p>
+                        Calculate discounts and identify
+                        unusually large price reductions.
+                    </p>
+
+                    <label for="originalPrice">Original Price (₹)</label>
+                    <input
+                        type="number"
+                        id="originalPrice"
+                        placeholder="Example: 5000"
+                        min="0"
+                    >
+
+                    <label for="discountedPrice">Discounted Price (₹)</label>
+                    <input
+                        type="number"
+                        id="discountedPrice"
+                        placeholder="Example: 999"
+                        min="0"
+                    >
+
+                    <button type="button" id="discountButton" class="tool-button">
+                        Calculate Discount
+                    </button>
+
+                    <div id="discountResult" class="tool-result"
+                         aria-live="polite"></div>
+                </article>
+
+
+                <!-- SAFETY ADVISOR -->
+                <article class="feature-card" id="advisor">
+
+                    <div class="feature-icon">🛡️</div>
+
+                    <h3>Safety Advisor</h3>
+
+                    <p>
+                        Get recommendations based on warning
+                        signs found during your website scan.
+                    </p>
+
+                    <div id="advisorResult" class="tool-result">
+                        <p>Scan a website to receive safety recommendations.</p>
+                    </div>
+
+                </article>
+
+
+                <!-- WEBSITE COMPARISON -->
+                <article class="feature-card comparison-card" id="compare">
+
+                    <div class="feature-icon">⚖️</div>
+
+                    <h3>Compare Two Websites</h3>
+
+                    <p>
+                        Compare possible warning signs
+                        across two shopping websites.
+                    </p>
+
+                    <label for="compareUrl1">First Website</label>
+                    <input
+                        type="text"
+                        id="compareUrl1"
+                        placeholder="https://firstshop.com"
+                    >
+
+                    <label for="compareUrl2">Second Website</label>
+                    <input
+                        type="text"
+                        id="compareUrl2"
+                        placeholder="https://secondshop.com"
+                    >
+
+                    <button type="button" id="compareButton" class="tool-button">
+                        Compare Websites
+                    </button>
+
+                    <div id="compareResult" class="tool-result"
+                         aria-live="polite"></div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BEFORE YOU PAY CHECKLIST -->
+        <section class="section checklist-section" id="checklist">
+
+            <div class="section-heading">
+                <span class="eyebrow">SHOPPING SAFETY</span>
+                <h2>Before You Pay Checklist</h2>
+                <p>
+                    Complete these checks before making
+                    an online purchase.
+                </p>
+            </div>
+
+            <div class="checklist-card">
+
+                <div class="progress-header">
+                    <h3>Your Safety Progress</h3>
+                    <span id="progressText">0% Completed</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+
+                <div class="checklist-items">
+
+                    <label class="check-item">
+                        <input type="checkbox" class="safety-check">
+                        <span>Is the website using HTTPS?</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="safety-check">
+                        <span>Are seller contact details available?</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="safety-check">
+                        <span>Is the return and refund policy available?</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="safety-check">
+                        <span>Do product reviews look genuine and varied?</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="safety-check">
+                        <span>Are secure payment options available?</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="safety-check">
+                        <span>Is the product price realistic?</span>
+                    </label>
+
+                </div>
+
+                <div id="checklistMessage" class="checklist-message">
+                    Complete the checks before making a purchase.
+                </div>
+
+                <p class="disclaimer">
+                    Completing this checklist does not guarantee
+                    that a website is safe.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCAN HISTORY -->
+        <section class="section history-section" id="history">
+
+            <div class="section-heading">
+                <span class="eyebrow">YOUR ACTIVITY</span>
+                <h2>Recent Scan History</h2>
+                <p>
+                    Review your previously analysed websites.
+                </p>
+            </div>
+
+            <div class="history-card">
+
+                <div class="history-header">
+                    <h3>Previous Scans</h3>
+
+                    <button
+                        type="button"
+                        id="clearHistoryButton"
+                        class="clear-button"
+                    >
+                        Clear History
+                    </button>
+                </div>
+
+                <div id="historyList">
+                    <p class="empty-history">
+                        No scans yet. Your scan history will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMPORTANT NOTICE -->
+        <section class="disclaimer-section">
+
+            <span>⚠️</span>
+
+            <div>
+                <h3>Important Security Notice</h3>
+
+                <p>
+                    ShopTrust is a rule-based prototype that identifies
+                    possible warning signs. It does not guarantee that
+                    a website is safe or fraudulent. Always verify
+                    websites independently before sharing personal
+                    or payment information.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            🛡️ ShopTrust
+        </a>
+
+        <p>
+            Shop smart. Stay safe. Stay secure.
+        </p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#scanner">Scanner</a>
+            <a href="#features">Features</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ShopTrust | Lambda Lions | Helios Hackathon
+        </p>
+
+    </footer>
+
+</body>
+</html>
